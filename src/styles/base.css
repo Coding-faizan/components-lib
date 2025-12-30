@@ -4,4 +4,7 @@
     color: var(--text);
     font-family: var(--font-base);
   }
+  input:disabled {
+    cursor: not-allowed;
+  }
 }
