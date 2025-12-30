@@ -1,0 +1,28 @@
+@layer components {
+  .btn {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius);
+    background: var(--accent);
+    color: white;
+    border: 1px solid var(--border);
+  }
+
+  .btn--danger {
+    background: var(--danger);
+  }
+
+  .input {
+    padding: var(--space-sm);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+  }
+
+  .card {
+    padding: var(--space-md);
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+}
